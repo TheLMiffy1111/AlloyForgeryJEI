@@ -49,6 +49,7 @@ repositories {
 			}
 		}
 		filter {
+			includeGroup "net.mezzdev.config"
 			includeGroup "mezz.jei"
 		}
 	}
@@ -141,7 +142,8 @@ dependencies {
 	modImplementation "com.terraformersmc:modmenu:11.0.3"
 
 	// Dependencies
-	modImplementation("mezz.jei:jei-1.21.1-fabric:19.44.0.405") {transitive = false}
+	modImplementation("net.mezzdev.config:mezz_config-1.21.1-fabric:0.7.1") {transitive = false}
+	modImplementation("mezz.jei:jei-1.21.1-fabric:19.76.1.484") {transitive = false}
 	include(modImplementation("thelm.jeidrawables:JEIDrawables-Fabric:21.1.7"))
 	modImplementation "io.wispforest:owo-lib:0.12.15.4+1.21"
 	modImplementation "curse.maven:alloy-forgery-438718:5611901"
